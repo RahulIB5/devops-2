@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pgm1.ResultsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-04-27T00:50:57.306Z" hostname="RAHULHP" time="0.036">
+  <properties/>
+  <testcase name="testFail" classname="pgm1.ResultsTest" time="0.007"/>
+  <testcase name="testInvalid" classname="pgm1.ResultsTest" time="0.0"/>
+  <testcase name="testPass" classname="pgm1.ResultsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
